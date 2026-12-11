@@ -4,8 +4,8 @@
     "composer-runtime-api": "^2.0.0",
     "browscap/browscap-php": "^7.7.1",
     "psr/log": "^3.0.2",
-    "symfony/console": "^v8.1.10",
-    "symfony/filesystem": "^v8.1.6",
+    "symfony/console": "^v8.2.0",
+    "symfony/filesystem": "^v8.2.1",
     "matthiasmullie/scrapbook": "^1.5.5",
     "league/flysystem": "^3.36.0"
   },
