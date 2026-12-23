@@ -130,10 +130,6 @@ final class CompareCommand extends Command
                 continue;
             }
 
-            if (!$moduleConfig['class']) {
-                continue;
-            }
-
             $modules[] = $moduleConfig['name'];
         }
 

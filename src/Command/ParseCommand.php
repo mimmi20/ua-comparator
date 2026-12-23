@@ -78,7 +78,7 @@ final class ParseCommand extends Command
     {
         $this
             ->setName('parse')
-            ->setDescription('parses uaseragents with different useragent parsers')
+            ->setDescription('parses useragents with different useragent parsers')
             ->addOption(
                 'limit',
                 '-l',
