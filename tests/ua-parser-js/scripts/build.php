@@ -23,7 +23,11 @@ $uas = [];
 // The tests are split by the detected property, so one user agent may be part of multiple files
 foreach (['browser', 'cpu', 'device', 'engine', 'os'] as $type) {
     foreach (glob('data/' . $type . '/*.json') as $file) {
-        $provider = json_decode(file_get_contents($file), associative: true, flags: JSON_THROW_ON_ERROR);
+        $provider = json_decode(
+            file_get_contents($file),
+            associative: true,
+            flags: JSON_THROW_ON_ERROR,
+        );
 
         foreach ($provider as $data) {
             $ua = mb_trim((string) $data['ua']);
