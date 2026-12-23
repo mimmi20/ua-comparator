@@ -18,6 +18,19 @@ done
 
 echo "Done updating the parsers"
 
+cd ../tests
+
+for f in *; do
+    if [ -d ${f} ]; then
+        echo -e "\033[0;35mRunning update script for the \033[4;31m$f\033[0;35m test suite\033[0m"
+        cd $f
+        sh ./update.sh $*
+        cd ..
+    fi
+done
+
+echo "Done updating the test suites"
+
 cd ..
 
 echo "Updating browscap-php data..."

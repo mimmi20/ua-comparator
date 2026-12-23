@@ -21,6 +21,8 @@ $config
     ->addPathToScan(__DIR__ . '/public', isDev: false)
     ->addPathToScan(__DIR__ . '/src', isDev: false)
     ->addPathToScan(__DIR__ . '/tests', isDev: true)
+    // the test suites are standalone projects with their own dependencies
+    ->addPathRegexToExclude('~/tests/[^/]+/~')
     // applies only to directory scanning, not directly listed files
     ->setFileExtensions(['php'])
 

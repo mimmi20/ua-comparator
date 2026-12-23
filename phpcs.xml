@@ -27,5 +27,5 @@
     <file>.php-cs-fixer.php</file>
     <file>rector.php</file>
     <file>composer-dependency-analyser.php</file>
-    <exclude-pattern>web/*/(data|vendor|node_modules)</exclude-pattern>
+    <exclude-pattern>(tests|web)/*/(cache|data|vendor|node_modules)</exclude-pattern>
 </ruleset>

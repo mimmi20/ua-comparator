@@ -1,0 +1,18 @@
+{
+  "require": {
+    "php": "~8.5.0 || ~8.6.0",
+    "composer-runtime-api": "^2.0",
+    "jaybizzle/crawler-detect": "^v1.4.3",
+    "mimmi20/browscap-helper-source": "^11.0.1"
+  },
+  "config": {
+    "preferred-install": {
+      "jaybizzle/crawler-detect": "source",
+      "*": "dist"
+    },
+    "sort-packages": true,
+    "lock": false
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

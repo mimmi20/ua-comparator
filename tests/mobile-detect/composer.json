@@ -1,0 +1,18 @@
+{
+  "require": {
+    "php": "~8.5.0 || ~8.6.0",
+    "composer-runtime-api": "^2.0",
+    "mobiledetect/mobiledetectlib": "^4.11.0",
+    "mimmi20/browscap-helper-source": "^11.0.1"
+  },
+  "config": {
+    "preferred-install": {
+      "mobiledetect/mobiledetectlib": "source",
+      "*": "dist"
+    },
+    "sort-packages": true,
+    "lock": false
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

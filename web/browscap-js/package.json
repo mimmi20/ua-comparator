@@ -1,0 +1,23 @@
+{
+  "name": "browscap-js",
+  "version": "1.0.0",
+  "description": "browscap-js",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "browscap-js": "git+https://github.com/mimmi20/browscap-js.git#v4.0.6000032"
+  },
+  "overrides": {
+    "browscap-js-cache": "git+https://github.com/mimmi20/browscap-js-cache.git#v2.0.2",
+    "browscap-json-cache-files": "git+https://github.com/mimmi20/browscap-json-cache-files.git#v1.2.6000037"
+  },
+  "engines": {
+    "node": "^22.12.0 || >= 24.0.0"
+  },
+  "type": "module"
+}

@@ -1,0 +1,5 @@
+/vendor
+/node_modules
+/cache/*
+!/cache/.gitkeep
+/version.txt

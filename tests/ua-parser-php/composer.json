@@ -1,0 +1,24 @@
+{
+  "require": {
+    "php": "~8.5.0 || ~8.6.0",
+    "mustangostang/spyc": "^0.6.3",
+    "mimmi20/browscap-helper-source": "^11.0.1",
+    "ua-parser/uap-core": "dev-master"
+  },
+  "config": {
+    "preferred-install": {
+      "ua-parser/uap-core": "source",
+      "*": "dist"
+    },
+    "sort-packages": true,
+    "lock": false
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "repositories": [
+    {
+      "type": "git",
+      "url": "https://github.com/mimmi20/uap-core"
+    }
+  ]
+}

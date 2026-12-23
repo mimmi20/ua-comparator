@@ -1,0 +1,19 @@
+{
+  "require": {
+    "php": "~8.5.0 || ~8.6.0",
+    "composer-runtime-api": "^2.0",
+    "mimmi20/browscap-helper-source": "^11.0.1",
+    "whichbrowser/parser": "^v2.1.8",
+    "symfony/yaml": "^8.2.0"
+  },
+  "config": {
+    "preferred-install": {
+      "whichbrowser/parser": "source",
+      "*": "dist"
+    },
+    "sort-packages": true,
+    "lock": false
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

@@ -12,6 +12,10 @@ parameters:
     - src
     - tests
 
+  # the test suites are standalone projects with their own dependencies
+  excludePaths:
+    - tests/*/*
+
   scanFiles:
     - %currentWorkingDirectory%/vendor/autoload.php
     - %currentWorkingDirectory%/vendor/squizlabs/php_codesniffer/autoload.php
