@@ -1,0 +1,15 @@
+{
+  "require": {
+    "php": "~8.5.0 || ~8.6.0",
+    "composer-runtime-api": "^2.0",
+    "zsxsoft/php-useragent": "^1.5",
+    "ramsey/uuid": "^4.10.0"
+  },
+  "config": {
+    "preferred-install": "dist",
+    "sort-packages": true,
+    "lock": false
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

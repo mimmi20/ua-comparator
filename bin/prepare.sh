@@ -45,3 +45,25 @@ for f in *; do
 done
 
 echo "Done preparing the parsers"
+
+cd ../tests
+
+for f in *; do
+    if [ -d ${f} ]; then
+        echo -e "\033[0;35mRunning prepare script for the \033[4;31m$f\033[0;35m test suite\033[0m"
+        cd $f
+        sh ./prepare.sh $*
+        cd ..
+    fi
+done
+
+echo "Done preparing the test suites"
+
+echo "Updating browscap-php data..."
+./vendor/bin/browscap-php browscap:update --cache ./data/cache/browscap --remote-file Full_PHP_BrowscapINI -vv
+./vendor/bin/browscap-php browscap:fetch --remote-file Full_PHP_BrowscapINI -vv data/cache/browscap/browscap.ini
+
+echo "Updating ua-parser data..."
+php vendor/ua-parser/uap-php/bin/uaparser ua-parser:update
+
+echo "Done updating the data"

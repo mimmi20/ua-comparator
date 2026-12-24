@@ -1,0 +1,19 @@
+{
+  "name": "3rd-eden-useragent",
+  "version": "1.0.0",
+  "description": "useragent",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "useragent": "^2.3.0"
+  },
+  "engines": {
+    "node": "^22.12.0 || >= 24.0.0"
+  },
+  "type": "module"
+}

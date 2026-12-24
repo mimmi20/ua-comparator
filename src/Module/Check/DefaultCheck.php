@@ -60,14 +60,14 @@ final class DefaultCheck implements CheckInterface
 
         $rawContent = $response->getBody()->getContents();
 
-        if (str_contains((string) $rawContent, '<')) {
+        if (str_contains($rawContent, '<')) {
             throw new RuntimeException(
                 'An Error occured while calling "' . $uri . '". Response is "' . $response->getBody()->getContents() . '"',
             );
         }
 
         $content = json_decode(
-            html_entity_decode((string) $rawContent),
+            html_entity_decode($rawContent),
             depth: 512,
             flags: JSON_THROW_ON_ERROR,
         );

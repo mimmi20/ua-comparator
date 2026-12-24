@@ -160,17 +160,6 @@
         "headers": {}
       }
     },
-    "fyre": {
-      "name": "fyre",
-      "enabled": true,
-      "requires-cache": false,
-      "request": {
-        "method": "GET",
-        "uri": "http://localhost:8000/fyre/",
-        "params": {},
-        "headers": {}
-      }
-    },
     "agentzero": {
       "name": "agentzero",
       "enabled": true,

@@ -27,7 +27,6 @@ return [
             \UaComparator\Handler\DonatjHandler::class => InvokableFactory::class,
             \UaComparator\Handler\EndorphinHandler::class => InvokableFactory::class,
             \UaComparator\Handler\ForocoDetectionHandler::class => InvokableFactory::class,
-            \UaComparator\Handler\FyreUseragentHandler::class => InvokableFactory::class,
             \UaComparator\Handler\MatomoHandler::class => InvokableFactory::class,
             \UaComparator\Handler\MobileDetectHandler::class => InvokableFactory::class,
             \UaComparator\Handler\PlatinePhpHandler::class => \UaComparator\Handler\PlatinePhpHandlerFactory::class,

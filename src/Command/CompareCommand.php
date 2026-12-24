@@ -17,8 +17,8 @@ use DirectoryIterator;
 use IteratorIterator;
 use JsonException;
 use Monolog\Handler\PsrHandler;
-use Monolog\Logger;
 use Noodlehaus\Config;
+use Psr\Log\LoggerInterface;
 use RuntimeException;
 use SplFileInfo;
 use Symfony\Component\Console\Command\Command;
@@ -56,7 +56,7 @@ final class CompareCommand extends Command
     public const int FIRST_COL_LENGTH = 20;
 
     /** @throws LogicException */
-    public function __construct(private readonly Logger $logger, private readonly Config $config)
+    public function __construct(private readonly LoggerInterface $logger, private readonly Config $config)
     {
         parent::__construct();
     }
@@ -127,10 +127,6 @@ final class CompareCommand extends Command
             }
 
             if (!$moduleConfig['name']) {
-                continue;
-            }
-
-            if (!$moduleConfig['class']) {
                 continue;
             }
 

@@ -1,0 +1,19 @@
+{
+  "name": "uaparserjs",
+  "version": "1.0.0",
+  "description": "ua-parser-js",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ua-parser-js": "^2.0.10"
+  },
+  "engines": {
+    "node": "^22.12.0 || >= 24.0.0"
+  },
+  "type": "module"
+}

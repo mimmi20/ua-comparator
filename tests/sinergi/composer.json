@@ -1,0 +1,19 @@
+{
+  "require": {
+    "php": "~8.5.0 || ~8.6.0",
+    "composer-runtime-api": "^2.0",
+    "sinergi/browser-detector": "^6.1.4",
+    "ramsey/uuid": "^4.10.0",
+    "ext-simplexml": "*"
+  },
+  "config": {
+    "preferred-install": {
+      "sinergi/browser-detector": "source",
+      "*": "dist"
+    },
+    "sort-packages": true,
+    "lock": false
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
