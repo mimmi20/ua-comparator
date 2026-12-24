@@ -17,7 +17,6 @@ use DirectoryIterator;
 use IteratorIterator;
 use JsonException;
 use Monolog\Handler\PsrHandler;
-use Monolog\Logger;
 use Noodlehaus\Config;
 use Psr\Log\LoggerInterface;
 use RuntimeException;

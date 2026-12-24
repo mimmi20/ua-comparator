@@ -13,9 +13,7 @@ declare(strict_types = 1);
 
 namespace UaComparator\Command;
 
-use BrowscapHelper\Source\BrowscapSource;
 use BrowscapHelper\Source\BrowserDetectorSource;
-use BrowscapHelper\Source\DirectorySource;
 use BrowscapHelper\Source\MatomoSource;
 use BrowscapHelper\Source\OutputAwareInterface;
 use BrowscapHelper\Source\UapCoreSource;
@@ -29,7 +27,6 @@ use MatthiasMullie\Scrapbook\Adapters\Flysystem;
 use MatthiasMullie\Scrapbook\Adapters\MemoryStore;
 use MatthiasMullie\Scrapbook\Psr6\Pool;
 use Monolog\Handler\PsrHandler;
-use Monolog\Logger;
 use Noodlehaus\Config;
 use Psr\Log\LoggerInterface;
 use Symfony\Component\Console\Command\Command;
