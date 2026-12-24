@@ -2,7 +2,7 @@
   "require": {
     "php": "~8.5.0 || ~8.6.0",
     "mustangostang/spyc": "^0.6.3",
-    "mimmi20/browscap-helper-source": "^11.0.1",
+    "mimmi20/browscap-helper-source": "^11.0.3",
     "ua-parser/uap-core": "dev-master"
   },
   "config": {

@@ -2,7 +2,7 @@
   "require": {
     "php": "~8.5.0 || ~8.6.0",
     "composer-runtime-api": "^2.0",
-    "mimmi20/browscap-helper-source": "^11.0.1",
+    "mimmi20/browscap-helper-source": "^11.0.3",
     "woothee/woothee-testset": "^v1.13.0",
     "mustangostang/spyc": "^0.6.3"
   },

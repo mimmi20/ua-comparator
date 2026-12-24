@@ -4,7 +4,7 @@
     "composer-runtime-api": "^2.0",
     "matomo/device-detector": "^6.5.2",
     "mustangostang/spyc": "^0.6.3",
-    "mimmi20/browscap-helper-source": "^11.0.1"
+    "mimmi20/browscap-helper-source": "^11.0.3"
   },
   "config": {
     "preferred-install": "dist",
