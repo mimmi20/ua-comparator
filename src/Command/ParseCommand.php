@@ -31,6 +31,7 @@ use MatthiasMullie\Scrapbook\Psr6\Pool;
 use Monolog\Handler\PsrHandler;
 use Monolog\Logger;
 use Noodlehaus\Config;
+use Psr\Log\LoggerInterface;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Exception\InvalidArgumentException;
 use Symfony\Component\Console\Input\InputInterface;
@@ -64,7 +65,7 @@ use const JSON_THROW_ON_ERROR;
 final class ParseCommand extends Command
 {
     /** @throws \Symfony\Component\Console\Exception\LogicException */
-    public function __construct(private readonly Logger $logger, private readonly Config $config)
+    public function __construct(private readonly LoggerInterface $logger, private readonly Config $config)
     {
         parent::__construct();
     }
@@ -192,13 +193,11 @@ final class ParseCommand extends Command
         $output->writeln('initializing sources ...');
 
         $sources = [
-            new BrowscapSource(),
             new MatomoSource(),
             new UapCoreSource(),
             new WhichBrowserSource(),
             new WootheeSource(),
             new BrowserDetectorSource(),
-            new DirectorySource('data/useragents'),
         ];
 
         /*

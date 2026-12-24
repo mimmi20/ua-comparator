@@ -30,14 +30,3 @@ for f in *; do
 done
 
 echo "Done updating the test suites"
-
-cd ..
-
-echo "Updating browscap-php data..."
-./vendor/bin/browscap-php browscap:update --cache ./data/cache/browscap --remote-file Full_PHP_BrowscapINI -vv
-./vendor/bin/browscap-php browscap:fetch --remote-file Full_PHP_BrowscapINI -vv data/cache/browscap/browscap.ini
-
-echo "Updating ua-parser data..."
-php vendor/ua-parser/uap-php/bin/uaparser ua-parser:update
-
-echo "Done updating the data"
