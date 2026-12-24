@@ -31,3 +31,8 @@ data/cache/browscap/browscap.ini
 /log/*
 /data/cache
 /web/browscap-php/data
+/tests/ua-parser-js/data
+/tests/ua-parser-js/node_modules
+/web/3rd-eden-useragent/node_modules
+/web/browscap-js/node_modules
+/web/browscap-php-diablomedia/data
